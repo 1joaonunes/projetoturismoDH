@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="index.css">
+    <title>TurisMadeira</title>
+</head>
+
+<body>
+    <!--este é o header, está no início da página pois representa o conteúdo introdutório 
+        e indica que estamos no site infoalunos(supostamente)-->
+        <!--este é o menu de navegação lateral, está ao lado pois permite uma navegação simples e sem sobrepor o header
+        mas também por ficar idêntico ao infoalunos. -->
+    <header>
+        <div style="display:flex; gap: 20px;">
+            <section>
+                <div id="logo"><img id="imagemlogo" src="logomadeira.png" alt="logotipo do site"></div>
+
+                <h1 id="titulomain">TurisMadeira</h1>
+            </section>
+            <section id="clima">
+                <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122.88 122.88">
+                    <defs>
+                        <style>
+                            .cls-1 {
+                                fill: #fcdb33;
+                            }
+                        </style>
+                    </defs>
+                    <title>sun-color</title>
+                    <path class="cls-1"
+                        d="M30,13.21A3.93,3.93,0,1,1,36.8,9.27L41.86,18A3.94,3.94,0,1,1,35.05,22L30,13.21Zm31.45,13A35.23,35.23,0,1,1,36.52,36.52,35.13,35.13,0,0,1,61.44,26.2ZM58.31,4A3.95,3.95,0,1,1,66.2,4V14.06a3.95,3.95,0,1,1-7.89,0V4ZM87.49,10.1A3.93,3.93,0,1,1,94.3,14l-5.06,8.76a3.93,3.93,0,1,1-6.81-3.92l5.06-8.75ZM109.67,30a3.93,3.93,0,1,1,3.94,6.81l-8.75,5.06a3.94,3.94,0,1,1-4-6.81L109.67,30Zm9.26,28.32a3.95,3.95,0,1,1,0,7.89H108.82a3.95,3.95,0,1,1,0-7.89Zm-6.15,29.18a3.93,3.93,0,1,1-3.91,6.81l-8.76-5.06A3.93,3.93,0,1,1,104,82.43l8.75,5.06ZM92.89,109.67a3.93,3.93,0,1,1-6.81,3.94L81,104.86a3.94,3.94,0,0,1,6.81-4l5.06,8.76Zm-28.32,9.26a3.95,3.95,0,1,1-7.89,0V108.82a3.95,3.95,0,1,1,7.89,0v10.11Zm-29.18-6.15a3.93,3.93,0,0,1-6.81-3.91l5.06-8.76A3.93,3.93,0,1,1,40.45,104l-5.06,8.75ZM13.21,92.89a3.93,3.93,0,1,1-3.94-6.81L18,81A3.94,3.94,0,1,1,22,87.83l-8.76,5.06ZM4,64.57a3.95,3.95,0,1,1,0-7.89H14.06a3.95,3.95,0,1,1,0,7.89ZM10.1,35.39A3.93,3.93,0,1,1,14,28.58l8.76,5.06a3.93,3.93,0,1,1-3.92,6.81L10.1,35.39Z" />
+                </svg>
+                <section style=" display:flex; flex-direction: column; align-items: center; justify-content: center;">
+                    <p style="font-size: 10px;">Funchal | Quinta, 8</p>
+                    <section style="display: flex; gap: 10px;">
+                        <h5>Máx: 13°C</h5>
+                        <h5>Mín: 8°C</h5>
+                    </section>
+                </section>
+            </section>
+            <section class="controls">
+                <label><input id="themeToggle" type="checkbox"> Modo Escuro</label>
+            </section>
+
+            <script>
+                const toggle = document.getElementById('themeToggle');
+                toggle.addEventListener('change', () => {
+                    document.documentElement.classList.toggle('dark', toggle.checked);
+                });
+            </script>
+            <section>
+
+            </section>
+        </div>
+    </header>
+    <main>
+        <div id="sidenav">
+            <a class="sidenav_A" href="index.html">Início</a>
+            <div class="sidenav_item">
+                <a class="sidenav_A" href="#">Geral</a>
+                <ul class="hide">
+                    <li><a href="preferencias.html">Preferências</a></li>
+                    <li><a href="dadosepriv.html">Dados Pessoais</a></li>
+                    <li><a href="ajuda.html">Ajuda</a></li>
+                </ul>
+            </div>
+
+            <div class="sidenav_item">
+                <a class="sidenav_A" href="#">Lugares e o que fazer</a>
+                <ul class="hide">
+                    <li><a href="principaisatr.html">Principais Atrações</a></li>
+                    <li><a href="melhoresexp.html">Melhores experiências</a></li>
+                    <li><a href="lugares.html">Lugares</a></li>
+                </ul>
+            </div>
+
+            <div class="sidenav_item">
+                <a class="sidenav_A" href="#">Inspiração de Viagem</a>
+                <ul class="hide">
+                    <li><a href="tendencias.html">Tendências</a></li>
+                    <li><a href="melhoreslug.html">Melhores lugares</a></li>
+                    <li><a href="festas.html">Festas</a></li>
+                    <li><a href="gastronomia.html">Gastronomia</a></li>
+                    <li><a href="trilhoslevadas.html">Trilhos e levadas</a></li>
+                    <li><a href="natureza.html">Natureza</a></li>
+                    <li><a href="cultura.html">Cultura</a></li>
+                    <li><a href="desportos.html">Desportos</a></li>
+                    <li><a href="guia.html">Guias de viagem</a></li>
+                </ul>
+            </div>
+
+            <div class="sidenav_item">
+                <a class="sidenav_A" href="#">Reservas</a>
+                <ul class="hide">
+                    <li><a href="atividades.html">Atividades a realizar</a></li>
+                    <li><a href="arquivoatividades.html">Arquivo de atividades</a></li>
+                </ul>
+            </div>
+
+            <div class="sidenav_item">
+                <a class="sidenav_A" href="#">Favoritos</a>
+                <ul class="hide">
+                    <li><a href="listaartigos.html">Lista de artigos</a></li>
+                    <li><a href="pesquisaatividades.html">Pesquisa de atividades</a></li>
+                </ul>
+            </div>
+            <a class="sidenav_A" href="notificacoes.html">Notificações</a>
+            <a class="sidenav_A" href="carrinho.html">Carrinho</a>
+        </div>
+        <div class="tablecempx">
+            <div style="display: flex;">
+                <section id="paginaprincipal">
+                    <h2>Madeira</h2>
+                    <div class="imagemtexto">
+                        <img src="madeira031henrique-seruca.jpg" alt="Madeira panorama">
+
+                        <p>No meio do Atlântico, as ilhas da Madeira e do Porto Santo são um refúgio de beleza natural.
+                            Entre o azul do mar e o verde-esmeralda da vegetação sobressai o colorido exótico das
+                            flores,
+                            num arquipélago em que dois terços são área protegida e onde se encontra a maior floresta
+                            laurissilva do mundo.</p>
+                    </div>
+                    <h3>Porto Santo</h3>
+                    <div class="textoimagem">
+                        <p>Num ambiente naturalmente acolhedor, equilíbrio e bem-estar são referências habituais. A
+                            Madeira oferece vários complexos balneares e acessos ao mar com boas condições para a
+                            náutica de recreio e para o mergulho. A ilha de Porto Santo, em particular, é o local ideal
+                            para fugir ao stress e fazer um programa de talassoterapia. Ou umas férias de praia
+                            combinadas com umas partidas de golfe.
+                        </p>
+                        <img src="portosanto.jpg" alt="porto santo panorama">
+                    </div>
+                    <h2>O que visitar na Madeira</h2>
+                    <p>A Madeira e o Porto Santo vão surpreendê-lo com paisagens deslumbrantes e um rico património
+                        cultural e histórico, aonde quer que vá. De norte a sul e de uma ponta a outra, descubra tudo
+                        aquilo que pode visitar.</p>
+                    <section class="map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1481815.9595563696!2d-17.650480469861265!3d33.860852742061766!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc5fe9a0f8f92eef%3A0xc77e56774ba5e6f!2sMadeira!5e0!3m2!1sen!2spt!4v1768205887559!5m2!1sen!2spt"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </section>
+
+                </section>
+                <section id="eventos">
+                    <section class="caixatitulo">
+                        Eventos
+                    </section>
+                    <section class="caixa">
+                        <img src="imagemcarnaval.jpg">
+                        <h5>Carnaval da Madeira</h5>
+                        <p>O Carnaval arranca oficialmente na 6ª feira que antecede o Entrudo e só termina (...)</p>
+                        <a href="festas.html">Ver mais</a>
+                    </section>
+                </section>
+            </div>
+        </div>
+    </main>
+    <!--aqui está o footer e encontra-se no final da página por uma questão de estrutura lógica e usabilidade,
+     marcando o fim do conteúdo principal e fornecendo informações secundárias-->
+    <footer>
+        <div class="footerprinc">
+            <div>
+                <div id="logosfooter">
+                    <img src="logomadeira.png" alt="logos do footer">
+                    <p id="titulomain">TurisMadeira</p>
+                </div>
+            </div>
+            <div style="display:flex; gap: 40px;">
+                <section class="linksfooter">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="preferencias.html">Preferências</a></li>
+                        <li><a href="dadosepriv.html">Dados Pessoais</a></li>
+                        <li><a href="ajuda.html">Ajuda</a></li>
+                        <li><a href="principaisatr.html">Principais Atrações</a></li>
+                        <li><a href="melhoresexp.html">Melhores experiências</a></li>
+                    </ul>
+                </section>
+                <section class="linksfooter">
+                    <ul>
+                        <li><a href="lugares.html">Lugares</a></li>
+                        <li><a href="tendencias.html">Tendências</a></li>
+                        <li><a href="melhoreslug.html">Melhores lugares</a></li>
+                        <li><a href="festas.html">Festas</a></li>
+                        <li><a href="gastronomia.html">Gastronomia</a></li>
+                        <li><a href="trilhoslevadas.html">Trilhos e levadas</a></li>
+                    </ul>
+                </section>
+
+                <section class="linksfooter">
+                    <ul>
+                        <li><a href="natureza.html">Natureza</a></li>
+                        <li><a href="cultura.html">Cultura</a></li>
+                        <li><a href="desportos.html">Desportos</a></li>
+                        <li><a href="guia.html">Guias de viagem</a></li>
+                        <li><a href="atividades.html">Atividades a realizar</a></li>
+                        <li><a href="arquivoatividades.html">Arquivo de atividades</a></li>
+                    </ul>
+                </section>
+
+                <section class="linksfooter">
+                    <ul>
+                        <li><a href="listaartigos.html">Lista de artigos</a></li>
+                        <li><a href="pesquisaatividades.html">Pesquisa de atividades</a></li>
+                        <li> <a href="notificacoes.html">Notificações</a> </li>
+                        <li> <a href="carrinho.html">Carrinho</a> </li>
+                    </ul>
+                </section>
+                <section>
+                    <h6>Contactos:</h6>
+                    <p>Email: abcd@gmail.com</p>
+                    <p>Telefone: 291237218</p>
+                </section>
+            </div>
+        </div>
+        <div style="display: flex; justify-content: center; background-color: lightgray; padding: 10px;">
+            <p>Feito por mim</p>
+        </div>
+
+    </footer>
+</body>
+
+</html>
